@@ -46,6 +46,7 @@ from .invoke_crewai_automation_tool.invoke_crewai_automation_tool import (
     InvokeCrewAIAutomationTool,
 )
 from .json_search_tool.json_search_tool import JSONSearchTool
+from .litwit_tool.litwit_tool import LitWitAttestTool, LitWitVerifyTool
 from .linkup.linkup_search_tool import LinkupSearchTool
 from .llamaindex_tool.llamaindex_tool import LlamaIndexTool
 from .mdx_search_tool.mdx_search_tool import MDXSearchTool
